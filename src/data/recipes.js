@@ -7,6 +7,7 @@ const recipes = [
         image: "/images/biryani.jpg",
         ingredients: ["Rice", "Chicken", "Yogurt", "Spices"],
         instructions: "Cook all ingredients together and serve hot.",
+        category: "Pakistani",
     },
     {
         id: 2,
@@ -16,6 +17,7 @@ const recipes = [
         image: "/images/pizza.jpg",
         ingredients: ["Flour", "Cheese", "Tomato sauce", "Capsicum", "Olives"],
         instructions: "Cook all ingredients together and serve hot.",
+        category: "Italian",
     },
     {
         id: 3,
@@ -25,6 +27,7 @@ const recipes = [
         image: "/images/burger.jpg",
         ingredients: ["Burger bun", "Beef patty", "Cheese", "Lettuce", "Tomato", "Onion"],
         instructions: "Cook all ingredients together and serve hot.",
+        category: "Fast Food",
     }
 ];
 
